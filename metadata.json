@@ -1,0 +1,7 @@
+{
+  "name": "Nexus WMS - Smart Warehouse Management",
+  "description": "A high-performance warehouse management system featuring role-based access control, inventory tracking, and AI-powered stock insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
